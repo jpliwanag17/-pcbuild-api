@@ -1,0 +1,67 @@
+
+[
+  {
+    "name": "Processor (CPU)",
+    "shortName": "CPU",
+    "subtitle": "Central Processing Unit",
+    "overview": "The CPU executes instructions, performs calculations, and processes data.",
+    "functions": "• Executes instructions\n• Performs calculations\n• Coordinates system operations",
+    "buyingTips": "Check core count, performance, and motherboard socket compatibility."
+  },
+  {
+    "name": "Graphics Card (GPU)",
+    "shortName": "GPU",
+    "subtitle": "Graphics Processing Unit",
+    "overview": "The GPU renders graphics, images, videos, and 3D environments.",
+    "functions": "• Renders graphics\n• Processes 3D environments\n• Accelerates supported workloads",
+    "buyingTips": "Consider VRAM, performance, power requirements, and case clearance."
+  },
+  {
+    "name": "Motherboard",
+    "shortName": "MOBO",
+    "subtitle": "Main Circuit Board",
+    "overview": "The motherboard connects and enables communication between computer components.",
+    "functions": "• Connects hardware\n• Enables device communication\n• Provides expansion slots",
+    "buyingTips": "Check CPU socket, chipset, RAM compatibility, and form factor."
+  },
+  {
+    "name": "Memory (RAM)",
+    "shortName": "RAM",
+    "subtitle": "Random Access Memory",
+    "overview": "RAM temporarily stores information used by running applications.",
+    "functions": "• Stores temporary data\n• Supports multitasking\n• Provides fast data access",
+    "buyingTips": "Consider capacity, DDR generation, speed, and motherboard compatibility."
+  },
+  {
+    "name": "Storage (SSD/HDD)",
+    "shortName": "SSD/HDD",
+    "subtitle": "Persistent Data Storage",
+    "overview": "Storage devices retain operating systems, applications, and personal files.",
+    "functions": "• Stores files\n• Stores applications\n• Retains data after shutdown",
+    "buyingTips": "Consider capacity, performance, interface, and budget."
+  },
+  {
+    "name": "Power Supply (PSU)",
+    "shortName": "PSU",
+    "subtitle": "Power Supply Unit",
+    "overview": "The PSU converts AC electricity into DC power for computer components.",
+    "functions": "• Supplies electrical power\n• Converts AC to DC\n• Powers internal hardware",
+    "buyingTips": "Check wattage, reliability, connectors, and electrical protections."
+  },
+  {
+    "name": "Cooling System",
+    "shortName": "COOLING",
+    "subtitle": "Thermal Management",
+    "overview": "Cooling systems remove heat and maintain safe operating temperatures.",
+    "functions": "• Dissipates heat\n• Controls temperature\n• Reduces thermal throttling",
+    "buyingTips": "Check cooling capacity, socket compatibility, airflow, and clearance."
+  },
+  {
+    "name": "Computer Case",
+    "shortName": "CASE",
+    "subtitle": "Computer Chassis",
+    "overview": "The computer case houses and protects internal hardware.",
+    "functions": "• Protects hardware\n• Provides ventilation\n• Supports component installation",
+    "buyingTips": "Check motherboard size, GPU clearance, airflow, and cable management."
+  }
+]
